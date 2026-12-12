@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Página estática: sem formulário e sem dados sensíveis. Publique sempre em HTTPS. -->
+<title>ECOSYSTEM AGENCY | Gestão &amp; Criação Digital</title>
+<meta name="claude:search" content="Página de links para a bio do Instagram da agência digital Ecosystem Agency, de Londrina, Paraná. Tem botões de orçamento e de suporte por WhatsApp, e-mail e Instagram, lista de serviços com valores, três pacotes mensais (Start, Pro e Premium), condições comerciais e um espaço de portfólio. Visual escuro azul-marinho com neon ciano e roxo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fundo:#05060f; --painel:#0b0e22; --linha:#1d2552; --texto:#eef1ff; --suave:#98a2d0;
+  --ciano:#27d8ff; --roxo:#a45cff; color-scheme:dark;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;color:var(--texto);font:400 1rem/1.55 Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 50% -10%,#2a1260aa,transparent 55%),var(--fundo)}
+h1,h2,h3{font-family:Orbitron,Inter,system-ui,sans-serif;margin:0;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ciano);outline-offset:3px}
+main{width:min(560px,100% - 2rem);margin:0 auto;padding:2rem 0 3rem}
+section{margin-top:3rem;scroll-margin-top:1rem}
+h2{font-size:1.25rem;margin-bottom:.4rem;text-shadow:0 0 18px #27d8ff44}
+.sub{color:var(--suave);margin:0 0 1.2rem;font-size:.95rem}
+
+/* ENTRADA SUAVE */
+.in{animation:sobe .7s both;animation-delay:calc(var(--i,0) * 90ms)}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}}
+
+/* TOPO */
+.topo{text-align:center}
+.logo{width:96px;height:auto;filter:drop-shadow(0 0 12px #27d8ff77);animation:pulsa 5s ease-in-out infinite}
+@keyframes pulsa{50%{filter:drop-shadow(0 0 20px #a45cffaa)}}
+.topo h1{font-size:clamp(1.5rem,7.5vw,2.3rem);font-weight:900;letter-spacing:.05em;margin-top:.9rem;text-shadow:0 0 22px #8fb6ff66}
+.topo .seg{color:var(--ciano);font-weight:600;margin:.3rem 0 .2rem}
+.topo .loc{color:var(--suave);font-size:.92rem;margin:0}
+
+/* BOTÕES */
+.links{display:grid;gap:.75rem;margin-top:1.6rem}
+.btn{display:block;text-align:center;padding:.95rem 1.2rem;border-radius:14px;font-weight:600;text-decoration:none;border:1px solid var(--linha);background:var(--painel);transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--ciano);box-shadow:0 0 24px -8px var(--ciano)}
+.btn small{display:block;font-weight:400;color:var(--suave);font-size:.82rem}
+.btn.p{border:0;color:#04101c;background:linear-gradient(120deg,var(--ciano),var(--roxo));box-shadow:0 0 28px -8px var(--ciano)}
+.btn.p small{color:#04101cb3}
+.btn.s{padding:.7rem 1rem;font-size:.92rem}
+.duplo{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+button.btn{font:inherit;font-weight:600;font-size:.92rem;color:var(--texto);cursor:pointer;width:100%}
+
+/* SERVIÇOS */
+.lista{display:grid;gap:.7rem}
+.item{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;padding:1rem;border:1px solid var(--linha);border-radius:14px;background:var(--painel)}
+.item b{display:block;font-weight:600}
+.item span{color:var(--ciano);font-size:.95rem}
+.item .btn{flex:0 0 auto}
+
+/* PLANOS */
+.planos{display:grid;gap:1rem}
+.plano{position:relative;padding:1.3rem;border:1px solid var(--linha);border-radius:18px;background:var(--painel)}
+.plano h3{font-size:1.1rem;letter-spacing:.06em}
+.preco{font:900 1.7rem Orbitron,sans-serif;margin:.3rem 0 .8rem}
+.preco small{font:400 .9rem Inter,sans-serif;color:var(--suave)}
+.plano ul{list-style:none;margin:0 0 1.1rem;padding:0;display:grid;gap:.4rem}
+.plano li::before{content:"✓";color:var(--ciano);margin-right:.55rem}
+.plano.pro{border:1px solid var(--roxo);background:linear-gradient(160deg,#a45cff26,var(--painel) 60%);box-shadow:0 0 36px -10px var(--roxo)}
+.selo{position:absolute;top:-.7rem;right:1rem;padding:.2rem .8rem;border-radius:99px;font-size:.78rem;font-weight:600;color:#04101c;background:linear-gradient(120deg,var(--ciano),var(--roxo))}
+
+/* CONDIÇÕES / PORTFÓLIO */
+.cond{margin:0;padding-left:1.2rem;color:var(--suave);display:grid;gap:.35rem;font-size:.95rem}
+.cond li::marker{color:var(--roxo)}
+.vazio{padding:2rem 1rem;text-align:center;border:1px dashed var(--linha);border-radius:14px;color:var(--suave)}
+footer{margin-top:3rem;text-align:center;color:var(--suave);font-size:.85rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<!-- ===== TOPO ===== -->
+<header class="topo">
+  <!-- Logo em SVG. Para usar a sua imagem: <img src="logo.png" class="logo" alt="Ecosystem"> -->
+  <svg class="logo in" viewBox="0 0 100 112" fill="none" role="img" aria-label="Logo Ecosystem">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27d8ff"/><stop offset="1" stop-color="#a45cff"/></linearGradient></defs>
+    <g stroke="url(#g)" stroke-width="4" stroke-linecap="square">
+      <path d="M50 4 94 29V83L50 108 6 83V29Z"/>
+      <path d="M50 14 85 34V78L50 98 15 78V34Z" stroke-width="2" opacity=".7"/>
+      <path d="M44 38H29V74H44M29 56H42" stroke-width="5"/>
+      <path d="M71 38H54V56H71V74H54" stroke-width="5"/>
+    </g>
+  </svg>
+  <h1 class="in" style="--i:1">ECOSYSTEM AGENCY</h1>
+  <p class="seg in" style="--i:2">Gestão &amp; Criação Digital</p>
+  <p class="loc in" style="--i:3">Agência digital · Londrina - Paraná · @ecosystem.agency</p>
+
+  <nav class="links" aria-label="Links principais">
+    <!-- Botão 1: WhatsApp (o número fica no script, no fim da página) -->
+    <a class="btn p in" style="--i:4" data-wa="">Solicitar orçamento<small>Chamar no WhatsApp</small></a>
+    <!-- WhatsApp de suporte: +55 43 99819-2718 (para trocar, use 55 + DDD + número, só dígitos) -->
+    <a class="btn in" style="--i:5" href="https://wa.me/5543998192718?text=Ol%C3%A1!%20Preciso%20de%20suporte%20da%20Ecosystem." target="_blank" rel="noopener noreferrer">Suporte<small>Chamar no WhatsApp</small></a>
+    <a class="btn in" style="--i:5" href="mailto:ecosystem.agency@gmail.com?subject=Or%C3%A7amento%20-%20Ecosystem" target="_blank" rel="noopener noreferrer">Contato por e-mail<small>ecosystem.agency@gmail.com</small></a>
+    <!-- Alternativas caso o app de e-mail não abra (comum no navegador do Instagram) -->
+    <div class="duplo in" style="--i:5"><a class="btn s" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ecosystem.agency@gmail.com&amp;su=Or%C3%A7amento%20-%20Ecosystem" target="_blank" rel="noopener noreferrer">Abrir no Gmail</a><button class="btn s" type="button" id="copiar">Copiar e-mail</button></div>
+    <a class="btn in" style="--i:6" href="#servicos">Conheça nossos serviços</a>
+    <a class="btn in" style="--i:7" href="#planos">Conheça nossos planos</a>
+    <a class="btn in" style="--i:8" href="https://instagram.com/ecosystem.agency" target="_blank" rel="noopener noreferrer">Instagram<small>@ecosystem.agency</small></a>
+    <a class="btn in" style="--i:9" href="#portfolio">Portfólio</a>
+  </nav>
+</header>
+
+<!-- ===== SERVIÇOS ===== -->
+<section id="servicos">
+  <h2>Serviços</h2>
+  <p class="sub">Contrate só o que você precisa. Toque em Orçar para falar sobre o serviço.</p>
+  <div class="lista">
+    <!-- Para alterar: troque o nome/preço no texto e o mesmo texto em data-wa -->
+    <div class="item"><div><b>Gestão de Instagram</b><span>R$ 450/mês</span></div><a class="btn s" data-wa="Gestão de Instagram (R$ 450/mês)">Orçar</a></div>
+    <div class="item"><div><b>Criação de artes</b><span>R$ 29 por arte</span></div><a class="btn s" data-wa="Criação de artes (R$ 29 por arte)">Orçar</a></div>
+    <div class="item"><div><b>Edição de Reels</b><span>R$ 49 por vídeo</span></div><a class="btn s" data-wa="Edição de Reels (R$ 49 por vídeo)">Orçar</a></div>
+    <div class="item"><div><b>Identidade visual</b><span>R$ 450</span></div><a class="btn s" data-wa="Identidade visual (R$ 450)">Orçar</a></div>
+    <div class="item"><div><b>Site institucional simples</b><span>R$ 900</span></div><a class="btn s" data-wa="Site institucional simples (R$ 900)">Orçar</a></div>
+    <div class="item"><div><b>Gestão de tráfego pago</b><span>R$ 350/mês</span></div><a class="btn s" data-wa="Gestão de tráfego pago (R$ 350/mês)">Orçar</a></div>
+    <div class="item"><div><b>Automações empresariais</b><span>Sob orçamento</span></div><a class="btn s" data-wa="Automações empresariais (sob orçamento)">Orçar</a></div>
+  </div>
+</section>
+
+<!-- ===== PLANOS ===== -->
+<section id="planos">
+  <h2>Pacotes mensais</h2>
+  <p class="sub">Escolha o pacote e fale com a gente.</p>
+  <div class="planos">
+    <article class="plano">
+      <h3>START</h3>
+      <div class="preco">R$ 450<small>/mês</small></div>
+      <ul><li>8 publicações</li><li>Criação de artes</li><li>Legendas</li><li>Planejamento de conteúdo</li><li>Agendamento de publicações</li></ul>
+      <a class="btn" data-wa="Pacote START (R$ 450/mês)">Quero o START</a>
+    </article>
+    <article class="plano pro">
+      <span class="selo">Destaque</span>
+      <h3>PRO</h3>
+      <div class="preco">R$ 650<small>/mês</small></div>
+      <ul><li>12 publicações</li><li>4 Reels</li><li>Planejamento estratégico</li><li>Criação de legendas</li><li>Relatório de desempenho</li></ul>
+      <a class="btn p" data-wa="Pacote PRO (R$ 650/mês)">Quero o PRO</a>
+    </article>
+    <article class="plano">
+      <h3>PREMIUM</h3>
+      <div class="preco">R$ 950<small>/mês</small></div>
+      <ul><li>16 publicações</li><li>8 Reels</li><li>Planejamento estratégico</li><li>Gestão de conteúdo</li><li>Relatório de desempenho</li></ul>
+      <a class="btn" data-wa="Pacote PREMIUM (R$ 950/mês)">Quero o PREMIUM</a>
+    </article>
+  </div>
+</section>
+
+<!-- ===== CONDIÇÕES ===== -->
+<section id="condicoes">
+  <h2>Condições comerciais</h2>
+  <ul class="cond">
+    <li>Valores promocionais de lançamento válidos pelos primeiros 3 meses.</li>
+    <li>Contratos mensais.</li>
+    <li>Pagamento antecipado.</li>
+    <li>Serviços extras cobrados separadamente.</li>
+    <li>Filmagens presenciais não inclusas.</li>
+    <li>Verba de anúncios não inclusa.</li>
+    <li>Atendimento diário não incluso nos pacotes.</li>
+  </ul>
+</section>
+
+<!-- ===== PORTFÓLIO ===== -->
+<section id="portfolio">
+  <h2>Portfólio</h2>
+  <!-- Quando tiver trabalhos, troque este bloco por imagens: <img src="trabalho1.jpg" alt="Descrição"> -->
+  <div class="vazio">Em breve, os nossos trabalhos aparecem aqui.</div>
+</section>
+
+<footer>© <span id="ano"></span> ECOSYSTEM AGENCY · Londrina - PR</footer>
+</main>
+
+<script>
+  // TROQUE O NÚMERO AQUI: 55 + DDD + número, só dígitos (hoje: WhatsApp comercial)
+  const NUMERO = "5543999063829";
+  const BASE = "Olá! Conheci a Ecosystem pelo Instagram e gostaria de conhecer melhor os serviços e solicitar um orçamento.";
+  document.querySelectorAll("[data-wa]").forEach(a => {
+    const item = a.dataset.wa;
+    const msg = item ? "Olá! Conheci a Ecosystem pelo Instagram e tenho interesse em: " + item + ". Gostaria de solicitar um orçamento." : BASE;
+    a.href = "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(msg);
+    a.target = "_blank"; a.rel = "noopener noreferrer";
+  });
+  document.getElementById("ano").textContent = new Date().getFullYear();
+  const cp = document.getElementById("copiar");
+  cp.addEventListener("click", async () => {
+    const t = "ecosystem.agency@gmail.com";
+    try { await navigator.clipboard.writeText(t); cp.textContent = "E-mail copiado!"; } catch (e) { cp.textContent = t; }
+    setTimeout(() => cp.textContent = "Copiar e-mail", 3500);
+  });
+</script>
+</body>
+</html>
